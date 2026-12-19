@@ -1,0 +1,40 @@
+{
+  "name": "@ra2remake/community-maps",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "exports": {
+    "./*": "./dist/*"
+  },
+  "files": [
+    "dist/**/*.js",
+    "dist/**/*.d.ts",
+    "README.md",
+    "maps/index.json",
+    "maps/*.json.gz",
+    "scenes/*.json.gz"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@ra2remake/engine": "1.0.0",
+    "@ra2remake/ra2": "1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "typescript": "5.9.3"
+  },
+  "ra2remake": {
+    "mod": {
+      "id": "ww:community-maps",
+      "version": "1.0.0",
+      "requires": {
+        "ww:ra2": "2.0.0"
+      }
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
